@@ -1,0 +1,14 @@
+{
+  "name": "day-10-mini-social",
+  "version": "1.0.0",
+  "description": "Mini red social con Express para la clase 10",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "express": "^4.19.2"
+  }
+}
